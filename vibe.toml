@@ -2,7 +2,7 @@
 name = "qwen-code"
 group = "org.vibevm.qwen"
 kind = "app"
-version = "0.0.1"
+version = "0.0.2"
 epoch = 1
 template = true
 format = "normal"
@@ -100,6 +100,9 @@ version = "0.27.1"
 
 [[template.versions.item]]
 version = "0.27.2"
+
+[[template.versions.item]]
+version = "0.28.7"
 
 # One `SHA256SUMS` per release, in `sha256sum(1)` form, naming every archive of
 # that release. It carries no sizes, so no option declares `size` and the step

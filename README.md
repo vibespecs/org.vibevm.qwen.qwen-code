@@ -1,3 +1,7 @@
+## Candidate update (0.28.7)
+
+This source preserves the historical package files and version domain. The current CLI is 0.28.7; template revision 0.0.2 is not a CLI version. Historical measurements and examples below remain labelled with their original versions.
+
 # Qwen Code application package
 
 This package installs [Qwen Code](https://github.com/QwenLM/qwen-code) — the

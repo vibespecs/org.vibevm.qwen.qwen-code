@@ -1,3 +1,34 @@
+## Packaging revision 0.28.8 — supplier Qwen Code 0.28.7
+
+**0.28.8 is a Vibe packaging-only revision, not an upstream Qwen Code
+release.** It continues to download the pinned supplier 0.28.7 archives with
+the same upstream URLs, SHA-256 digests and payload root. Qwen Code itself
+still reports 0.28.7. The template revision is a separate identity. Published template `0.0.2` and
+its version domain remain unchanged; `0.28.8` is a concrete package, not a
+version rendered by that template. No template `0.0.3` is introduced.
+
+On Windows, the owned install first extracts the unchanged supplier ZIP
+(75,816,170 bytes), then copies this package's exact
+`qwen-standalone-bootstrap.cjs` to `$app_root/vibe-qwen-standalone.cjs`.
+The `qwen` launcher starts `$app_root/node/node.exe` directly with that adapter
+as its sole fixed argument: no shell or batch wrapper interprets user arguments.
+The adapter validates the owned `bin/qwen.cmd` and `lib/cli-entry.js`, sets
+`QWEN_CODE_LAUNCHER_PATH` to the supplier shim, preserves literal arguments,
+and imports the supplier entry in the same bundled Node process. Supplier
+files are not patched; the launcher and public command IDs remain `qwen`.
+Linux and macOS retain their existing supplier shim launchers.
+
+### Historical documentation retained below
+
+Everything below is the prior revision's historical documentation, not a
+live claim for this packaging revision. In particular, its template revision
+and release counts, Windows `bin/qwen.cmd` launcher, no-size statement,
+publishing examples and prompt-carrier verification claims describe the
+older package or its stated measurement versions. This packaging change
+makes no new prompt-carrier verification claim.
+
+---
+
 ## Candidate update (0.28.7)
 
 This source preserves the historical package files and version domain. The current CLI is 0.28.7; template revision 0.0.2 is not a CLI version. Historical measurements and examples below remain labelled with their original versions.
